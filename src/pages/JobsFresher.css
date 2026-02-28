@@ -1,0 +1,92 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+  }
+  
+  /* Navbar Styles */
+  .navbar {
+    transition: background-color 0.3s ease;
+  }
+  
+  .navbar:hover {
+    background-color: #027b8d;
+  }
+  
+  .navbar .navbar-brand {
+    font-size: 2rem;
+    font-weight: bold;
+  }
+  
+  /* Animated Heading */
+  .animated-heading {
+    animation: fadeIn 2s ease-in-out;
+  }
+  
+  @keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+  }
+  
+  /* Job Card Styles */
+  .job-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .job-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  }
+  
+  .card-title {
+    font-size: 1.25rem;
+    font-weight: bold;
+  }
+  
+  .card-text {
+    font-size: 1rem;
+  }
+  
+  .card-body {
+    padding: 1.5rem;
+  }
+  
+  .job-icon {
+    font-size: 40px;
+    color: #0295A9;
+  }
+  
+  .btn-outline-primary {
+    border-color: #0295A9;
+    color: #0295A9;
+  }
+  
+  .btn-outline-primary:hover {
+    background-color: #0295A9;
+    color: white;
+  }
+  
+  /* Footer Styles */
+  footer {
+    background-color: #0295A9;
+  }
+  
+  footer a {
+    text-decoration: none;
+  }
+  
+  footer a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Responsive Styles */
+  @media (max-width: 768px) {
+    .container {
+      padding-left: 1rem;
+      padding-right: 1rem;
+    }
+    
+    .card-body {
+      padding: 1rem;
+    }
+  }
+  

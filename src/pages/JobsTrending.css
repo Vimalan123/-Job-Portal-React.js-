@@ -1,0 +1,16 @@
+.job-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .job-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+  }
+  
+  .badge-popular {
+    background-color: #ffc107;
+    color: black;
+  }
+  
+  /* Add your custom styles here */
+  
